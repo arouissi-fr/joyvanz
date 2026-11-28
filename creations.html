@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les créations — JOYVANZ by Jouini</title>
+<meta name="description" content="Les sacs et accessoires JOYVANZ : cuir, perles et cristal, faits à la main en Tunisie.">
+<script>try{if(sessionStorage.getItem('jv'))document.documentElement.classList.add('entre')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="rideau" aria-hidden="true"><i></i><i></i></div>
+<div class="fil" aria-hidden="true">
+  <svg class="fil__aiguille" viewBox="0 0 12 44"><path d="M6 0 L8 30 Q6 44 4 30 Z" fill="#fff"/><ellipse cx="6" cy="7" rx="1" ry="3" fill="#000"/></svg>
+</div>
+
+<nav class="nav" aria-label="Navigation principale">
+  <a class="nav__marque" href="index.html">JOYVANZ</a>
+  <ul class="nav__liens">
+    <li><a href="creations.html">Créations</a></li>
+    <li><a href="atelier.html">Atelier</a></li>
+    <li><a href="commander.html">Commander</a></li>
+  </ul>
+</nav>
+
+<main>
+  <header class="entete entete--croquis">
+    <svg class="croquis" viewBox="0 0 600 470" aria-hidden="true">
+      <g class="croquis__reperes">
+        <path pathLength="1" d="M120 452 H480"/><path pathLength="1" d="M300 40 V462"/>
+        <path pathLength="1" d="M120 200 V462"/><path pathLength="1" d="M480 200 V462"/>
+      </g>
+      <g class="croquis__traits">
+        <path pathLength="1" style="--o:0" d="M235 232 C235 115 365 115 365 232"/>
+        <path pathLength="1" style="--o:1" d="M215 232 C215 90 385 90 385 232"/>
+        <path pathLength="1" style="--o:2" d="M170 230 H430 L455 420 Q455 440 435 440 H165 Q145 440 145 420 Z"/>
+        <path pathLength="1" style="--o:3" d="M165 228 H435 V300 Q300 350 165 300 Z"/>
+        <path pathLength="1" style="--o:4" d="M300 304 L314 322 L300 344 L286 322 Z"/>
+      </g>
+      <g class="croquis__points">
+        <path d="M182 246 H418 L440 414 Q440 426 428 426 H172 Q160 426 160 414 Z"/>
+        <path d="M177 240 H423 V292 Q300 336 177 292 Z"/>
+      </g>
+    </svg>
+    <div class="entete__masque"><h1 data-lettres>Les créations</h1></div>
+    <div class="entete__couture" aria-hidden="true"></div>
+    <p class="entete__intro">Sacs en cuir, sacs en perles, bijoux de sac en cristal. Touchez une pièce pour la voir de près.</p>
+  </header>
+
+  <section class="galerie" aria-label="Toutes les pièces">
+    <div class="filtres" role="group" aria-label="Filtrer par matière">
+      <button type="button" data-filtre="tout" aria-pressed="true">Tout voir</button>
+      <button type="button" data-filtre="cuir" aria-pressed="false">Cuir</button>
+      <button type="button" data-filtre="perles" aria-pressed="false">Perles</button>
+      <button type="button" data-filtre="cristal" aria-pressed="false">Cristal</button>
+    </div>
+    <div class="perles" data-couleur="tout" aria-hidden="true"></div>
+    <div class="grille">
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="La dernière création de l'atelier, présentée en novembre 2026. Cuir brun, deux anses rondes, fermoirs dorés ciselés.">
+        <span class="carte__vue voile"><img src="images/icone-marche.jpg" alt="Le sac ICÔNE posé sur une marche de pierre"></span>
+        <span class="carte__nom">ICÔNE</span>
+        <span class="carte__matiere">Cuir brun</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="Un petit sac noir à poignée, photographié sur une porte ancienne de la médina.">
+        <span class="carte__vue voile"><img src="images/atiq.jpg" alt="Le sac ATIQ suspendu à une porte ancienne en bois sculpté"></span>
+        <span class="carte__nom">ATIQ</span>
+        <span class="carte__matiere">Cuir noir</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir perles" data-texte="Un rabat en cuir brun, traversé par une bandoulière de perles sombres.">
+        <span class="carte__vue voile"><img src="images/tt-porte-cuir.jpg" alt="Sac en cuir brun à bandoulière perlée, sur une porte cloutée" style="object-position:50% 25%"></span>
+        <span class="carte__nom">Cuir et perles</span>
+        <span class="carte__matiere">Cuir brun, perles</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles cuir" data-texte="Un corps clair, une anse et une bande centrale en perles dorées.">
+        <span class="carte__vue voile"><img src="images/tt-porte-perles.jpg" alt="Sac clair à anse et bande de perles dorées, sur une porte cloutée"></span>
+        <span class="carte__nom">Perles dorées</span>
+        <span class="carte__matiere">Perles, cuir clair</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles" data-texte="Des perles rouges, blanches et vertes, comme une tranche de pastèque.">
+        <span class="carte__vue voile"><img src="images/tt-pasteque.jpg" alt="Sac en perles rouges, blanches et vertes" loading="lazy"></span>
+        <span class="carte__nom">Pastèque</span>
+        <span class="carte__matiere">Perles de couleur</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles cuir" data-texte="Des perles de bois couleur miel, une patte en cuir et un fermoir doré.">
+        <span class="carte__vue voile"><img src="images/tt-bois.jpg" alt="Sac en perles de bois avec une patte en cuir" loading="lazy"></span>
+        <span class="carte__nom">Perles de bois</span>
+        <span class="carte__matiere">Perles de bois, cuir</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles" data-texte="Un sac rond, entièrement en perles rouges, avec une anse tressée.">
+        <span class="carte__vue voile"><img src="images/tt-rouge.jpg" alt="Sac rond en perles rouges tenu par son anse tressée" loading="lazy"></span>
+        <span class="carte__nom">Perles rouges</span>
+        <span class="carte__matiere">Perles</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles" data-texte="Un panier tressé, bordé et porté par des perles de bois.">
+        <span class="carte__vue voile"><img src="images/tt-panier.jpg" alt="Panier tressé bordé de perles de bois" loading="lazy"></span>
+        <span class="carte__nom">Panier perlé</span>
+        <span class="carte__matiere">Fibre tressée, perles</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="Un sac à main en cuir, présenté en vidéo par le créateur.">
+        <span class="carte__vue voile"><img src="images/tt-trex.jpg" alt="Le créateur présente le sac T-Rex" loading="lazy"></span>
+        <span class="carte__nom">T-Rex</span>
+        <span class="carte__matiere">Cuir</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="Un sac en cuir brun, avec deux ornements blancs en forme de coquillage.">
+        <span class="carte__vue voile"><img src="images/tt-coquillages.jpg" alt="Sac en cuir brun orné de deux coquillages blancs" loading="lazy"></span>
+        <span class="carte__nom">Coquillages</span>
+        <span class="carte__matiere">Cuir brun</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="Une pochette blanche, au cuir marqué de motifs en relief.">
+        <span class="carte__vue voile"><img src="images/tt-blanc.jpg" alt="Pochette blanche au cuir gaufré" loading="lazy"></span>
+        <span class="carte__nom">Blanc gaufré</span>
+        <span class="carte__matiere">Cuir blanc</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cristal" data-texte="Des bijoux de sac en cristal rose, en forme de cœur, montés sur chaîne.">
+        <span class="carte__vue voile"><img src="images/tt-cristal.jpg" alt="Bijoux de sac en cristal rose en forme de cœur" loading="lazy"></span>
+        <span class="carte__nom">Cœurs de cristal</span>
+        <span class="carte__matiere">Cristal</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="perles" data-texte="Des grappes de perles colorées à accrocher à son sac.">
+        <span class="carte__vue voile"><img src="images/tt-charm.jpg" alt="Grappes de perles vertes, rouges et orange" loading="lazy"></span>
+        <span class="carte__nom">Bijou de sac</span>
+        <span class="carte__matiere">Perles de couleur</span>
+      </div>
+      <div class="carte" role="button" tabindex="0" data-cat="cuir" data-texte="Un porte-cartes en cuir fauve, surpiqué de blanc, livré dans sa housse en toile.">
+        <span class="carte__vue voile"><img src="images/portefeuille.jpg" alt="Porte-cartes en cuir fauve posé sur la housse JOYVANZ" loading="lazy" style="object-position:40% 30%"></span>
+        <span class="carte__nom">Porte-cartes</span>
+        <span class="carte__matiere">Cuir fauve</span>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="fiche" aria-labelledby="fiche-nom">
+    <div class="fiche__rabat" aria-hidden="true"><i></i></div>
+    <button class="fiche__fermer" type="button">Fermer</button>
+    <div class="fiche__corps">
+      <div class="fiche__vue"><img src="" alt=""></div>
+      <div class="fiche__texte">
+        <h2 id="fiche-nom"></h2>
+        <p class="fiche__matiere"></p>
+        <p class="fiche__desc"></p>
+        <a class="bouton" href="https://www.instagram.com/joyvanz_/" target="_blank" rel="noopener">Demander cette pièce sur Instagram</a>
+      </div>
+    </div>
+  </dialog>
+
+  <section class="montage" data-assemble aria-labelledby="titre-montage">
+    <div class="montage__fixe">
+      <h2 id="titre-montage">Du patron au sac</h2>
+      <svg class="montage__sac" viewBox="0 0 600 500" role="img" aria-label="Les pièces d'un sac à main se rassemblent : deux anses, le corps, le rabat et le fermoir">
+        <g class="morceau" style="--x:210px;--y:80px;--r:32deg">
+          <g class="morceau__forme">
+          <path d="M235 232 C235 115 365 115 365 232" fill="none" stroke="#3d200f" stroke-width="13" stroke-linecap="round"/>
+          </g>
+          <text class="etiquette" x="300" y="262" text-anchor="middle">l'anse arrière</text>
+        </g>
+        <g class="morceau" style="--x:-170px;--y:60px;--r:-9deg">
+          <g class="morceau__forme">
+          <path d="M170 230 H430 L455 420 Q455 440 435 440 H165 Q145 440 145 420 Z" fill="#6b3a1e"/>
+          <path class="surpiqure" d="M182 246 H418 L440 414 Q440 426 428 426 H172 Q160 426 160 414 Z"/>
+          </g>
+          <text class="etiquette" x="300" y="475" text-anchor="middle">le corps</text>
+        </g>
+        <g class="morceau" style="--x:-200px;--y:-110px;--r:-26deg">
+          <g class="morceau__forme">
+          <path d="M215 232 C215 90 385 90 385 232" fill="none" stroke="#522b14" stroke-width="15" stroke-linecap="round"/>
+          </g>
+          <text class="etiquette" x="300" y="262" text-anchor="middle">l'anse avant</text>
+        </g>
+        <g class="morceau" style="--x:185px;--y:-170px;--r:13deg">
+          <g class="morceau__forme">
+          <path d="M165 226 H435 V300 Q300 350 165 300 Z" fill="#7d4726"/>
+          <path class="surpiqure" d="M177 238 H423 V292 Q300 336 177 292 Z"/>
+          </g>
+          <text class="etiquette" x="300" y="212" text-anchor="middle">le rabat</text>
+        </g>
+        <g class="morceau" style="--x:10px;--y:150px;--r:200deg">
+          <g class="morceau__forme">
+          <path d="M300 300 L316 322 L300 348 L284 322 Z" fill="#c8a35a" stroke="#8d7448" stroke-width="1.5"/>
+          </g>
+          <text class="etiquette" x="300" y="372" text-anchor="middle">le fermoir</text>
+        </g>
+      </svg>
+      <p class="montage__fin">Cinq pièces, un fil, deux mains.</p>
+    </div>
+  </section>
+
+  <section class="fin">
+    <h2>Chaque sac passe par les mêmes mains.</h2>
+    <p>Du premier croquis au dernier point, tout se fait à l'atelier.</p>
+    <a class="bouton" href="atelier.html">Visiter l'atelier</a>
+    <footer class="pied">
+      <span>© JOYVANZ by Jouini</span>
+      <span>Fait main en Tunisie depuis 2023</span>
+    </footer>
+  </section>
+</main>
+
+<script src="js/motion.js"></script>
+</body>
+</html>
