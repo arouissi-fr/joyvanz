@@ -1,6 +1,6 @@
 # JOYVANZ by Jouini — site vitrine (non officiel)
 
-Site d'hommage réalisé par une admiratrice, en attente de l'avis de la marque.
+Site d'hommage, en attente de l'avis de la marque.
 
 Site statique (HTML, CSS, JavaScript, aucune dépendance), publié avec GitHub Pages.
 
